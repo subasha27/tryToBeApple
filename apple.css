@@ -1,0 +1,184 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    background-color: #fff;
+    font-family: "SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif";
+    margin: 0;
+    overflow-x: hidden;
+    scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.nav {
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 7px auto 0 auto;
+    color: #333336;
+    background-color: rgba(250, 250, 252, .8);
+    padding: 6px 5px;
+    font-family: "SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif";
+}
+
+a {
+    padding: 0px 20px;
+}
+
+.logo {
+    width: 20px;
+    height: 20px;
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.cart-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.exclusive-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    background-color: #fff;
+    color: #64646e;
+    font-family: "SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif";
+}
+
+.first-banner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.first-banner h1 {
+    font-size: 48px;
+    font-weight: 600;
+    height: 5px;
+    font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif"
+}
+
+.first-banner p {
+    font-size: 24px;
+    line-height: 1.16667;
+    font-weight: 400;
+    letter-spacing: .009em;
+    font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+
+.btn-1 {
+    width: 125px;
+    height: 45px;
+    font-size: 16px;
+    background-color: #0071e3;
+    border-radius: 50px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    padding: 5px 15px;
+}
+
+.btn-2 {
+    width: 125px;
+    height: 45px;
+    font-size: 16px;
+    border: 1px solid #0071e3;
+    border-radius: 50px;
+    background-color: #fff;
+    color: #0071e3;
+    cursor: pointer;
+    padding: 5px 15px;
+}
+
+.image-drawer {
+    margin-top: 20px;
+    width: 100%;
+    background-image: url("iphoneImg.jpg");
+    background-size: cover;
+}
+
+.slideshow-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 0 48px;
+    background-color: #fff;
+    color: #1d1d1f;
+}
+
+.slideshow {
+    position: relative;
+    width: min(340px, 90vw);
+    height: min(460px, 120vw);
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.9s ease;
+    pointer-events: none;
+}
+
+.slide.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.slide-img-wrapper {
+    width: min(300px, 80vw);
+    height: min(400px, 106vw);
+    border-radius: 36px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+.slide-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.slide-label {
+    margin: 18px 0 0 0;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: .02em;
+    text-align: center;
+    opacity: 0.85;
+    white-space: nowrap;
+}

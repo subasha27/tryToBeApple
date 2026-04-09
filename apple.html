@@ -1,0 +1,105 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="apple.css" />
+    </head>
+    <body>
+        <div class="bar">
+            <div class="nav">
+                <img src="apple-logo.png" alt="apple logo" class="logo">
+                <a>Store</a>
+                <a>Mac</a>
+                <a>iPad</a>
+                <a>iPhone</a>
+                <a>Watch</a>
+                <a>AirPods</a>
+                <a>TV & Home</a>
+                <a>Entertainment</a>
+                <a>Accessories</a>
+                <a>Support</a>
+                <a><img src="search.png" alt="Search" class="search-icon"></a>
+                <a><img src="cart.svg" alt="Cart" class="cart-icon"></a>
+           </div>
+        </div>
+        <div class="exclusive-wrapper">
+            <p>Get up to 6 months of No Cost EMI* plus up to ₹10000 instant cashback on selected products with eligible cards.<a href="#">Shop ></a></p>
+        </div>
+        <div>
+            <div class="first-banner">
+                <h1>iPhone</h1>
+                <p>Meet the latest iPhone lineup.</p>
+                <div class="btn-wrapper">
+                    <button class="btn-1">Learn more</button>
+                    <button class="btn-2">Shop iPhone</button>
+                </div>
+            </div>
+            <img class="image-drawer" src="iphoneImg.jpg" alt="Iphone 16 Linup">
+            <div class="slideshow-wrapper" id="slideshowWrapper">
+                <div class="slideshow" id="slideshow">
+                    <div class="slide active" data-bg="#1d1d1f">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_black__epmfmcpap0sy_large.jpg" alt="iPhone 17 Black" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 — Black</p>
+                    </div>
+                    <div class="slide" data-bg="#d6cce8">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_lavender__etuerbkei0ya_large.jpg" alt="iPhone 17 Lavender" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 — Lavender</p>
+                    </div>
+                    <div class="slide" data-bg="#a8c0cc">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_mist_blue__fjf0c9euujee_large.jpg" alt="iPhone 17 Mist Blue" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 — Mist Blue</p>
+                    </div>
+                    <div class="slide" data-bg="#7a9e7e">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_sage__edsxj53vsn0i_large.jpg" alt="iPhone 17 Sage" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 — Sage</p>
+                    </div>
+                    <div class="slide" data-bg="#f0f0f0">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_white__cddjqf5mzlaq_large.jpg" alt="iPhone 17 White" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 — White</p>
+                    </div>
+                    <div class="slide" data-bg="#b84a1a">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_pro_max_cosmic_orange__d7yolstz8cmu_large.jpg" alt="iPhone 17 Pro Max Cosmic Orange" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 Pro Max — Cosmic Orange</p>
+                    </div>
+                    <div class="slide" data-bg="#1a3060">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_pro_max_deep_blue__frgcd836v866_large.jpg" alt="iPhone 17 Pro Max Deep Blue" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 Pro Max — Deep Blue</p>
+                    </div>
+                    <div class="slide" data-bg="#d8d8d8">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone17_pro_max_silver__dtw5i9e8osmu_large.jpg" alt="iPhone 17 Pro Max Silver" class="slide-image"></div>
+                        <p class="slide-label">iPhone 17 Pro Max — Silver</p>
+                    </div>
+                    <div class="slide" data-bg="#f0ece0">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone_air_cloud_white__fay39sc7sru6_large.jpg" alt="iPhone Air Cloud White" class="slide-image"></div>
+                        <p class="slide-label">iPhone Air — Cloud White</p>
+                    </div>
+                    <div class="slide" data-bg="#d8c080">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone_air_light_gold__c1s3ly3yjuc2_large.jpg" alt="iPhone Air Light Gold" class="slide-image"></div>
+                        <p class="slide-label">iPhone Air — Light Gold</p>
+                    </div>
+                    <div class="slide" data-bg="#6ab0d0">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone_air_sky_blue__kvm15b10x6qa_large.jpg" alt="iPhone Air Sky Blue" class="slide-image"></div>
+                        <p class="slide-label">iPhone Air — Sky Blue</p>
+                    </div>
+                    <div class="slide" data-bg="#2c2c2e">
+                        <div class="slide-img-wrapper"><img src="./all16images/compare_iphone_air_space_black__erjeo9fa6oa6_large.jpg" alt="iPhone Air Space Black" class="slide-image"></div>
+                        <p class="slide-label">iPhone Air — Space Black</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </body>
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let current = 0;
+
+        function goToSlide(index) {
+            slides[current].classList.remove('active');
+            current = (index + slides.length) % slides.length;
+            slides[current].classList.add('active');
+        }
+
+        document.getElementById('slideshow').addEventListener('click', () => {
+            goToSlide(current + 1);
+        });
+    </script>
+</html>
